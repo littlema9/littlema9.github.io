@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>
+    const wo = new URLSearchParams(window.location.search).get("wo");
+    if (wo) {
+      window.location = "com.salesforce.fieldservice://v1/sObject/" + wo;
+    } else {
+      document.body.innerHTML = "Missing WorkOrderId";
+    }
+  </script>
+</head>
+<body>
+Opening...
+</body>
+</html>
